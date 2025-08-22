@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(172, 238, 150) !important;
+}
+
+*{
+    color: #fff !important;
+}
+
+#update{
+    display: none;
+}
